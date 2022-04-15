@@ -10,6 +10,11 @@
 * Ocelot - An adjusted version of the Origin's Feline, removes weak arms, and adds 'scared of water'.
 * Dryad - A basic "Support" style Origin. Adds AOE Regeneration ability, but is limited by "eating" honey bottles and sunlight.
 
+## Resources and Credits:
+* Origins - apace100 Github - Main Source of Origins, Default Origin Powers, and the mod itself.
+* RP Origins - Keneh#9279 - Croak's Toxic Trail ; Modified for use in Dryad's Floral Aura.
+* [Home - Origins "Read The Docs"](https://origins.readthedocs.io/en/latest/)
+
 ## More In Depth Info About Each Class:
 ### Cave Spider: [Difficulty: **]
 ```
