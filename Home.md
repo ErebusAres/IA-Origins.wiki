@@ -7,7 +7,7 @@
 * Dryad - A basic "Support" style Origin. Adds AOE Regeneration ability, but is limited by "eating" honey bottles and sunlight.
 
 ## General Info:
-* The Origins in this pack are attempted to be Balanced, although each modpack is different and some origins may inherit perks other's could never achieve.
+* The Origins in this pack are intended to be Mostly Balanced, although I cannot guarantee this will be the case. Also, each modpack is different and some origins may inherit perks other's could never achieve.
 
 ## More In Depth Info About Each Class:
 ### Cave Spider: [Difficulty: **]
@@ -41,7 +41,8 @@
 [+] Photosynthesis (Regain Saturation In Sunlight)
 [+] Bee Friend (Bees Don't Anger When Stealing Honey) - untested
 [+] Friend of Nature (Being Near Flowers [3] Causes You To Regenerate HP)
-[+] Floral Aura (Provide an AOE Healing "Floral Scent" That Heals Anything Inside) - Not Fully Tested, Doesnt Toggle Off (G by default)
+[+] Floral Aura (Provide an AOE Healing "Floral Scent" That Heals Anything Inside) - Not Fully Tested.
 [-] Flammable (2x Damage Received From Fire)
 [-] Nectarivore (Only "Eat" Honey Bottles)
+[--] Friend To Nature (It *Literally* Pains You To Harm Plants. Take Damage From Hurting Plants) - Not Implemented Yet.
 ```
