@@ -11,8 +11,8 @@
 * Dryad - A basic "Support" style Origin. Adds AOE Regeneration ability, but is limited by "eating" honey bottles and sunlight.
 
 ## Resources and Credits:
-* Origins - apace100 Github - Main Source of Origins, Default Origin Powers, and the mod itself.
-* RP Origins - Keneh#9279 - Croak's Toxic Trail ; Modified for use in Dryad's Floral Aura.
+* [Origins](https://github.com/apace100/origins-fabric) - apace100 Github - Main Source of Origins, Default Origin Powers, and the mod itself.
+* [RP Origins](https://github.com/ItzKeneh/RpgOrigins/tree/40a670db72f0ab029d264af327d943c9e824d5d1) - ItzKeneh / Keneh#9279 - Croak's Toxic Trail ; Modified for use in Dryad's Floral Aura.
 * [Home - Origins "Read The Docs"](https://origins.readthedocs.io/en/latest/)
 
 ## More In Depth Info About Each Class:
