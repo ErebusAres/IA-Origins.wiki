@@ -10,7 +10,8 @@
 * The Origins in this pack are attempted to be Balanced, although each modpack is different and some origins may inherit perks other's could never achieve.
 
 ## More In Depth Info About Each Class:
-`Cave Spider: [Difficulty: **]
+### Cave Spider: [Difficulty: **]
+```
 [+] Wall Climbing (Climb Walls)
 [+] Cave Vision (Increased Vision in Caves/Night)
 [+] Fall Immunity (No Fall Damage)
@@ -23,8 +24,9 @@
 [-] Carnivore (Only Eat Meat)
 [-] Fragile (-3 Hearts Compared to Human)
 [-] Arthropod (Take Extra Damage From Bane of Arthropods)
-
-Ocelot: [Difficulty: *]
+```
+### Ocelot: [Difficulty: *]
+```
 [+] Fall Immunity (No Fall Damage)
 [+] Sprint Jump (Jump 2 Blocks while Sprinting)
 [+] Velvet Paws (No Stepping Sounds)
@@ -33,12 +35,13 @@ Ocelot: [Difficulty: *]
 [-] 9 Lives (9 Hearts of HP)
 [-] Pescatarian (Eat Only Fish)
 [-] Hates Water (Move Slower Under Water)
-
-Dryad (WORK IN PROGRESS): [Difficulty: *]
+```
+### Dryad (WORK IN PROGRESS): [Difficulty: *]
+```
 [+] Photosynthesis (Regain Saturation In Sunlight)
 [+] Bee Friend (Bees Don't Anger When Stealing Honey) - untested
 [+] Friend of Nature (Being Near Flowers [3] Causes You To Regenerate HP)
 [+] Floral Aura (Provide an AOE Healing "Floral Scent" That Heals Anything Inside) - Not Fully Tested, Doesnt Toggle Off (G by default)
 [-] Flammable (2x Damage Received From Fire)
 [-] Nectarivore (Only "Eat" Honey Bottles)
-`
+```
