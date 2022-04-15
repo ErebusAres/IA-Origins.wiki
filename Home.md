@@ -1,3 +1,7 @@
+## General Info:
+* The Origins in this pack are intended to be Mostly Balanced, although I cannot guarantee this will be the case. Also, each modpack is different and some origins may inherit perks other's could never achieve.
+* [Discord](http://discord.iceeares.com) - My Main Discord. Discord TOS and Server Rules Apply To Anyone Who Joins.
+
 ## Requirements:
 * This mod requires Pehkui, [Origins](https://github.com/apace100/origins-fabric), and the Fabric API.
 
@@ -5,9 +9,6 @@
 * Cave Spider - Smaller verion of the Origin's Arachnid, with venom (poison) attack applied to the target.
 * Ocelot - An adjusted version of the Origin's Feline, removes weak arms, and adds 'scared of water'.
 * Dryad - A basic "Support" style Origin. Adds AOE Regeneration ability, but is limited by "eating" honey bottles and sunlight.
-
-## General Info:
-* The Origins in this pack are intended to be Mostly Balanced, although I cannot guarantee this will be the case. Also, each modpack is different and some origins may inherit perks other's could never achieve.
 
 ## More In Depth Info About Each Class:
 ### Cave Spider: [Difficulty: **]
