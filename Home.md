@@ -13,7 +13,7 @@
 ## Resources and Credits:
 * [Origins](https://github.com/apace100/origins-fabric) - apace100 Github - Main Source of Origins, Default Origin Powers, and the mod itself.
 * [RP Origins](https://github.com/ItzKeneh/RpgOrigins/tree/40a670db72f0ab029d264af327d943c9e824d5d1) - ItzKeneh / Keneh#9279 - Croak's Toxic Trail ; Modified for use in Dryad's Floral Aura.
-* [Home - Origins "Read The Docs"](https://origins.readthedocs.io/en/latest/)
+* [Home - Origins "Read The Docs"](https://origins.readthedocs.io/en/latest/) - Useful information on how to get started and adding or modifying my own powers.
 
 ## More In Depth Info About Each Class:
 ### Cave Spider: [Difficulty: **]
