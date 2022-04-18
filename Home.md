@@ -42,7 +42,7 @@
 [-] Pescatarian (Eat Only Fish)
 [-] Hates Water (Move Slower Under Water)
 ```
-### Dryad (WORK IN PROGRESS): [Difficulty: **]
+### Dryad: [Difficulty: **]
 ```
 [+] Photosynthesis (Regain Saturation In Sunlight)
 [+] Bee Friend (Bees Don't Anger When Stealing Honey)
