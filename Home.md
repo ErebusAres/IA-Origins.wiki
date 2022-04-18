@@ -45,8 +45,8 @@
 ### Dryad (WORK IN PROGRESS): [Difficulty: *]
 ```
 [+] Photosynthesis (Regain Saturation In Sunlight)
-[+] Bee Friend (Bees Don't Anger When Stealing Honey) - untested
-[+] Friend of Nature (Being Near Flowers [3] Causes You To Regenerate HP)
+[+] Bee Friend (Bees Don't Anger When Stealing Honey)
+[+] Friend of Nature (Being Near Flowers [3] Causes You To Gain Resistance)
 [+] Floral Aura (Provide an AOE Healing "Floral Scent" That Heals Anything Inside) - Not Fully Tested.
 [-] Flammable (2x Damage Received From Fire)
 [-] Nectarivore (Only "Eat" Honey Bottles)
