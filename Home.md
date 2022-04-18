@@ -24,7 +24,7 @@
 [+] Fall Immunity (No Fall Damage)
 [+] Venomous (Small 1HP Poison Tick [5 Seconds])
 [+] Movement (Speed Very Slightly Increased)
-[+] Master of Webs (See entities in webs, move through webs, climb in webs. *Does not include the Webbing on Attack*)
+[+] Master of Webs (Origins Arachnid Master Of Webs Without Webbing on Attack)
 [/] Small Size (1/2 Size of Human)
 [-] Less Reach
 [-] Less Entity Reach
