@@ -43,7 +43,7 @@
 [-] Pescatarian (Eat Only Fish)
 [-] Hates Water (Move Slower Under Water)
 ```
-### Dryad: [Difficulty: **]
+### Dryad: [Difficulty: *]
 ```
 [+] Photosynthesis (Regain Saturation In Sunlight)
 [+] Friend of Nature (Being Near Flowers [3] Causes You To Gain Resistance)
@@ -52,3 +52,4 @@
 [-] Nectarivore (Only "Eat" Honey Bottles)
 [-] Friend To Nature (It *Literally* Pains You To Harm Plants. Take Damage From Hurting Plants)
 ```
+
