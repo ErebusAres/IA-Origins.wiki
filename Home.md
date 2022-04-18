@@ -42,13 +42,13 @@
 [-] Pescatarian (Eat Only Fish)
 [-] Hates Water (Move Slower Under Water)
 ```
-### Dryad (WORK IN PROGRESS): [Difficulty: *]
+### Dryad (WORK IN PROGRESS): [Difficulty: **]
 ```
 [+] Photosynthesis (Regain Saturation In Sunlight)
 [+] Bee Friend (Bees Don't Anger When Stealing Honey)
 [+] Friend of Nature (Being Near Flowers [3] Causes You To Gain Resistance)
-[+] Floral Aura (Provide an AOE Healing "Floral Scent" That Heals Anything Inside) - Not Fully Tested.
+[+] Floral Aura (Provide an AOE Healing "Floral Scent" That Heals Any Player Inside) - Not Fully Tested or Balanced.
 [-] Flammable (2x Damage Received From Fire)
 [-] Nectarivore (Only "Eat" Honey Bottles)
-[--] Friend To Nature (It *Literally* Pains You To Harm Plants. Take Damage From Hurting Plants) - Not Implemented Yet.
+[-] Friend To Nature (It *Literally* Pains You To Harm Plants. Take Damage From Hurting Plants)
 ```
