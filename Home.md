@@ -17,7 +17,7 @@
 
 ## More In Depth Info About Each Class:
 ### Cave Spider: [Difficulty: **]
-![Cave Spider](https://user-images.githubusercontent.com/3603760/164027315-c963e99f-f39f-4eae-b501-5579b540e9ee.png)
+![### Cave Spider](https://user-images.githubusercontent.com/3603760/164027315-c963e99f-f39f-4eae-b501-5579b540e9ee.png)
 ### Ocelot: [Difficulty: *]
 ![Ocelot](https://user-images.githubusercontent.com/3603760/164028796-585523d2-224b-48c4-96b7-a3bf0ea1a731.png)
 ### Dryad: [Difficulty: *]
