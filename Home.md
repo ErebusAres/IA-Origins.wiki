@@ -17,20 +17,8 @@
 
 ## More In Depth Info About Each Class:
 ### Cave Spider: [Difficulty: **]
-```
-[+] Wall Climbing (Climb Walls)
-[+] Cave Vision (Increased Vision in Caves/Night)
-[+] Fall Immunity (No Fall Damage)
-[+] Venomous (Small 1HP Poison Tick [5 Seconds])
-[+] Movement (Speed Very Slightly Increased)
-[+] Master of Webs (Origins Arachnid Master Of Webs Without Webbing on Attack)
-[/] Small Size (1/2 Size of Human)
-[-] Less Reach
-[-] Less Entity Reach
-[-] Carnivore (Only Eat Meat)
-[-] Fragile (-3 Hearts Compared to Human)
-[-] Arthropod (Take Extra Damage From Bane of Arthropods)
-```
+![CaveSpider](https://user-images.githubusercontent.com/3603760/164024280-3a27a562-8c02-478e-8ad4-14a219b8b360.png)
+
 ### Ocelot: [Difficulty: *]
 ```
 [+] Fall Immunity (No Fall Damage)
