@@ -21,5 +21,4 @@
 ### Ocelot: [Difficulty: *]
 ![Ocelot](https://user-images.githubusercontent.com/3603760/164028796-585523d2-224b-48c4-96b7-a3bf0ea1a731.png)
 ### Dryad: [Difficulty: *]
-![Dryad](https://user-images.githubusercontent.com/3603760/164030355-5cad409d-92b4-43ce-aad4-b29a6efd0082.png)
-
+![Dryad](https://user-images.githubusercontent.com/3603760/164030806-5a1dc830-3950-45f3-9962-e5b986743249.png)
