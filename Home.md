@@ -17,25 +17,9 @@
 
 ## More In Depth Info About Each Class:
 ### Cave Spider: [Difficulty: **]
-![CaveSpiderSmaller](https://user-images.githubusercontent.com/3603760/164024833-4fa638bf-37f5-4fd6-bc03-c76d264375c6.png)
+![Cave Spider](https://user-images.githubusercontent.com/3603760/164027315-c963e99f-f39f-4eae-b501-5579b540e9ee.png)
 ### Ocelot: [Difficulty: *]
-```
-[+] Fall Immunity (No Fall Damage)
-[+] Sprint Jump (Jump 2 Blocks while Sprinting)
-[+] Velvet Paws (No Stepping Sounds)
-[+] Cat Vision (See Slightly Better At Night)
-[+] Scare Creepers (Creepers Run From You)
-[-] 9 Lives (9 Hearts of HP)
-[-] Pescatarian (Eat Only Fish)
-[-] Hates Water (Move Slower Under Water)
-```
+![Ocelot](https://user-images.githubusercontent.com/3603760/164028796-585523d2-224b-48c4-96b7-a3bf0ea1a731.png)
 ### Dryad: [Difficulty: *]
-```
-[+] Photosynthesis (Regain Saturation In Sunlight)
-[+] Friend of Nature (Being Near Flowers [3] Causes You To Gain Resistance)
-[+] Floral Scent (Provide an AOE Healing "Floral Scent" That Heals Any Player, Villager, or Bee Inside)
-[-] Flammable (2x Damage Received From Fire)
-[-] Nectarivore (Only "Eat" Honey Bottles)
-[-] Friend To Nature (It *Literally* Pains You To Harm Plants. Take Damage From Hurting Plants)
-```
+![Dryad](https://user-images.githubusercontent.com/3603760/164030355-5cad409d-92b4-43ce-aad4-b29a6efd0082.png)
 
