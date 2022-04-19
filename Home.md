@@ -17,7 +17,8 @@
 
 ## More In Depth Info About Each Class:
 ### Cave Spider: [Difficulty: **]
-![CaveSpider](https://user-images.githubusercontent.com/3603760/164024280-3a27a562-8c02-478e-8ad4-14a219b8b360.png)
+![CaveSpiderSmaller](https://user-images.githubusercontent.com/3603760/164024833-4fa638bf-37f5-4fd6-bc03-c76d264375c6.png)
+
 
 ### Ocelot: [Difficulty: *]
 ```
