@@ -16,6 +16,9 @@
 * [Home - Origins "Read The Docs"](https://origins.readthedocs.io/en/latest/) - Useful information on how to get started and adding or modifying my own powers.
 
 ## More In Depth Info About Each Class:
-### ![Cave Spider](https://user-images.githubusercontent.com/3603760/164027315-c963e99f-f39f-4eae-b501-5579b540e9ee.png)
-### ![Ocelot](https://user-images.githubusercontent.com/3603760/164028796-585523d2-224b-48c4-96b7-a3bf0ea1a731.png)
-### ![Dryad](https://user-images.githubusercontent.com/3603760/164030806-5a1dc830-3950-45f3-9962-e5b986743249.png)
+### Cave Spider 
+![Cave Spider](https://user-images.githubusercontent.com/3603760/164027315-c963e99f-f39f-4eae-b501-5579b540e9ee.png)
+### Ocelot 
+![Ocelot](https://user-images.githubusercontent.com/3603760/164028796-585523d2-224b-48c4-96b7-a3bf0ea1a731.png)
+### Dryad 
+![Dryad](https://user-images.githubusercontent.com/3603760/164030806-5a1dc830-3950-45f3-9962-e5b986743249.png)
