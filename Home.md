@@ -18,8 +18,6 @@
 ## More In Depth Info About Each Class:
 ### Cave Spider: [Difficulty: **]
 ![CaveSpiderSmaller](https://user-images.githubusercontent.com/3603760/164024833-4fa638bf-37f5-4fd6-bc03-c76d264375c6.png)
-
-
 ### Ocelot: [Difficulty: *]
 ```
 [+] Fall Immunity (No Fall Damage)
