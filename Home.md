@@ -7,7 +7,7 @@
 
 ## What's in the Mod (summary):
 * Cave Spider - Smaller verion of the Origin's Arachnid, with venom (poison) attack applied to the target.
-* Ocelot - An adjusted version of the Origin's Feline, removes weak arms, and adds 'scared of water'.
+* Ocelot - An adjusted version of the Origin's Feline, removes weak arms, and adds 'hates water'.
 * Dryad - A basic "Support" style Origin. Adds AOE Regeneration ability, but is limited by "eating" honey bottles and sunlight.
 
 ## Resources and Credits:
