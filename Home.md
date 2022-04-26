@@ -22,3 +22,23 @@
 ![Ocelot](https://user-images.githubusercontent.com/3603760/164028796-585523d2-224b-48c4-96b7-a3bf0ea1a731.png)
 ### Dryad 
 ![Dryad](https://user-images.githubusercontent.com/3603760/164030806-5a1dc830-3950-45f3-9962-e5b986743249.png)
+### Rabbit
+```
++ Fast Movement Speed
++ High Jump
++ Fall Immune
+- Fast Metabolism
+- Vegetarian
+```
+### Treant (WIP)
+```
++ Large Body
+  • Longer Reach
+  • Longer Entity Reach
+  • Larger Size (3 Block Height)
++ Photosynthesis (Saturation In Sunlight)
++ Sun or Forest related buffs? (Not Determined yet)
+- Flammable (Extra Fire Damage Received)
+- Nectarivore (Eat Honey Bottles)
+- Wither in Desert/Super Hot Environments (Not Determined Yet)
+```
