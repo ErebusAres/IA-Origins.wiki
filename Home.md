@@ -9,6 +9,8 @@
 * Cave Spider - Smaller verion of the Origin's Arachnid, with venom (poison) attack applied to the target.
 * Ocelot - An adjusted version of the Origin's Feline, removes weak arms, and adds 'hates water'.
 * Dryad - A basic "Support" style Origin. Adds AOE Regeneration ability, but is limited by "eating" honey bottles and sunlight.
+* Rabbit - Fast and Jumpy Origin that Runs out of Hunger faster.
+* Treant (WIP) - Large Tree-Like Origin That Gains Bonuses In Sun or Forest Biomes. Weak to Fire.
 
 ## Resources and Credits:
 * [Origins](https://github.com/apace100/origins-fabric) - apace100 Github - Main Source of Origins, Default Origin Powers, and the mod itself.
